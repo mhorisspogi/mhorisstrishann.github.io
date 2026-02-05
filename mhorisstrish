@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine’s Invite for Trishann</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe4e6, #fff1f2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .flower {
+    position: absolute;
+    width: 120px;
+    opacity: 0.25;
+  }
+
+  .top-left { top: -20px; left: -20px; }
+  .top-right { top: -20px; right: -20px; }
+  .bottom-left { bottom: -20px; left: -20px; }
+  .bottom-right { bottom: -20px; right: -20px; }
+
+  .card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    position: relative;
+    z-index: 1;
+  }
+
+  h1 {
+    color: #be123c;
+    font-size: 2.3rem;
+    margin-bottom: 5px;
+  }
+
+  h2 {
+    color: #9f1239;
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: #475569;
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+  }
+
+  .btns {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  button {
+    padding: 12px 26px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .yes {
+    background: #be123c;
+    color: white;
+  }
+
+  .yes:hover {
+    background: #9f1239;
+    transform: scale(1.08);
+  }
+
+  .no {
+    background: #e5e7eb;
+    color: #374151;
+  }
+
+  .no:hover {
+    background: #d1d5db;
+  }
+
+  footer {
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #9f1239;
+  }
+</style>
+</head>
+
+<body>
+
+<img class="flower top-left" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Simple_flower.svg">
+<img class="flower top-right" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Simple_flower.svg">
+<img class="flower bottom-left" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Simple_flower.svg">
+<img class="flower bottom-right" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Simple_flower.svg">
+
+<div class="card">
+  <h1>💌 Trishann</h1>
+  <h2>Will you be my Valentine?</h2>
+
+  <p>
+    This Valentine’s Day, I was wondering…  
+    would you like to spend it with me? 🌹💖
+  </p>
+
+  <div class="btns">
+    <button class="yes" onclick="yesClicked()">Yes 💕</button>
+    <button class="no" onclick="noClicked()">No 🙃</button>
+  </div>
+
+  <footer>
+    — From Mhoriss
+  </footer>
+</div>
+
+<script>
+  function yesClicked() {
+    alert("YAY!! 💖 I can’t wait to spend Valentine’s with you, Trishann 🌹");
+  }
+
+  function noClicked() {
+    alert("That’s okay 😊 You’re still amazing, Trishann!");
+  }
+</script>
+
+</body>
+</html>
